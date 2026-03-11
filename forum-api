@@ -1,0 +1,22 @@
+forum-api
+│
+├─ pom.xml
+│
+└─ src/main
+   │
+   ├─ java/com/example/forum
+   │  │
+   │  ├─ ForumApplication.java
+   │  │
+   │  ├─ model/Topico.java
+   │  │
+   │  ├─ repository/TopicoRepository.java
+   │  │
+   │  ├─ controller/TopicoController.java
+   │  │
+   │  └─ security
+   │      ├─ SecurityConfig.java
+   │      └─ TokenService.java
+   │
+   └─ resources
+      └─ application.properties
